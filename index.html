@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" data-palette="crimson">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aarav &amp; Meera | Shubh Vivah · Wedding Invitation</title>
+  <meta name="description" content="With the blessings of our families, you are warmly invited to celebrate the wedding of Aarav &amp; Meera on 14th February 2027." />
+  <meta name="theme-color" content="#fbf4ec" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="locked">
+
+  <!-- ================= COVER ================= -->
+  <div class="cover" id="cover">
+    <img src="img/Ornate_Golden.webp" class="cover-arch" alt="" aria-hidden="true">
+    <img src="img/Ornate_Golden.webp" class="cover-arch cover-arch-bottom" alt="" aria-hidden="true">
+    <div class="cover-inner">
+      <p class="eyebrow">Shubh Vivah · Cordial Invitation</p>
+      <div class="cover-emblem" aria-hidden="true">✦ <span lang="sa">ॐ</span> ✦</div>
+      <h1 class="cover-names">Aarav <span>&amp;</span> Meera</h1>
+      <p class="cover-date">14 · 02 · 2027 · Jaipur</p>
+      <button class="btn btn-gold" id="openBtn" type="button">
+        <img src="img/ring2.webp" alt="" aria-hidden="true"> Open Wedding Invitation
+      </button>
+      <p class="cover-hint">Best experienced with sound on ♪</p>
+    </div>
+  </div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="main-header">
+    <nav class="nav" aria-label="Sections">
+      <a href="#welcome" class="nav-link active">Welcome</a>
+      <a href="#ceremonies" class="nav-link">Ceremonies</a>
+      <a href="#story" class="nav-link">Our Story</a>
+      <a href="#blessings" class="nav-link">Blessings</a>
+      <a href="#guest-blessings" class="nav-link">Wishes</a>
+      <a href="#venue" class="nav-link">Venue</a>
+    </nav>
+
+    <div class="header-tools">
+      <div class="palette-wrap">
+        <button class="palette-toggle" id="paletteToggle" type="button" aria-label="Change color palette" aria-expanded="false" title="Color Palettes">
+          <span class="palette-dot" aria-hidden="true"></span>
+        </button>
+        <div class="palette-popover" id="palettePopover" role="menu" aria-label="Choose color palette">
+          <p class="palette-heading">Royal Palettes</p>
+          <button class="palette-option active" type="button" data-set-palette="crimson" role="menuitemradio" aria-checked="true">
+            <span class="swatches">
+              <i style="background:#5f1624"></i>
+              <i style="background:#c29342"></i>
+              <i style="background:#fbf4ec"></i>
+            </span>
+            <span>Royal Sindoor</span>
+          </button>
+          <button class="palette-option" type="button" data-set-palette="emerald" role="menuitemradio" aria-checked="false">
+            <span class="swatches">
+              <i style="background:#0d3336"></i>
+              <i style="background:#c4943e"></i>
+              <i style="background:#f3eee1"></i>
+            </span>
+            <span>Peacock Emerald</span>
+          </button>
+          <button class="palette-option" type="button" data-set-palette="marigold" role="menuitemradio" aria-checked="false">
+            <span class="swatches">
+              <i style="background:#9e4716"></i>
+              <i style="background:#c88d2c"></i>
+              <i style="background:#fdf7eb"></i>
+            </span>
+            <span>Saffron Marigold</span>
+          </button>
+          <button class="palette-option" type="button" data-set-palette="plum" role="menuitemradio" aria-checked="false">
+            <span class="swatches">
+              <i style="background:#3f193a"></i>
+              <i style="background:#be837d"></i>
+              <i style="background:#faf2f5"></i>
+            </span>
+            <span>Moonlight Plum</span>
+          </button>
+        </div>
+      </div>
+
+      <button class="music-toggle" id="musicToggle" type="button" aria-label="Toggle music" title="Music">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 18V5l11-2v13" /><circle cx="6" cy="18" r="3" /><circle cx="17" cy="16" r="3" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <audio id="bgMusic" preload="none" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="welcome">
+      <span class="welcome-flower tl"></span>
+      <span class="welcome-flower tr"></span>
+      <span class="welcome-flower bl"></span>
+      <span class="welcome-flower br"></span>
+
+      <div class="hero-inner">
+        <p class="eyebrow reveal">Two Hearts · One Eternal Dharma</p>
+        <h1 id="names" aria-label="Aarav and Meera">Aarav &amp; Meera</h1>
+
+        <div class="middle-line reveal">
+          <span class="line"></span>
+          <span class="middle-text">Together Forever Begins<img src="img/ring2.webp" class="tagline-ring" alt="" aria-hidden="true"></span>
+          <span class="line"></span>
+        </div>
+
+        <div class="couple-wrapper reveal">
+          <div class="halo-ring" aria-hidden="true"></div>
+          <div class="arch">
+            <img src="img/couple-portrait.jpg" alt="Aarav and Meera in royal wedding attire" />
+          </div>
+        </div>
+
+        <div class="salam-wrapper reveal">
+          <div class="salam-text" lang="sa">॥ वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ॥</div>
+          <div class="salam">“With the grace of Lord Ganesha, we invite you to bless our sacred union.”</div>
+        </div>
+
+        <!-- Countdown -->
+        <div class="countdown reveal" id="countdown" aria-live="off">
+          <div class="cd-box"><b id="cdD">--</b><small>Days</small></div>
+          <div class="cd-box"><b id="cdH">--</b><small>Hours</small></div>
+          <div class="cd-box"><b id="cdM">--</b><small>Minutes</small></div>
+          <div class="cd-box"><b id="cdS">--</b><small>Seconds</small></div>
+        </div>
+        <p class="countdown-label reveal">until the auspicious Pheras</p>
+
+        <a href="#ceremonies" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+      </div>
+    </section>
+
+    <!-- ================= CEREMONIES ================= -->
+    <section class="section" id="ceremonies">
+      <div class="card reveal" id="manuscript">
+        <span class="corner-floral tl"></span>
+        <span class="corner-floral tr"></span>
+        <span class="corner-floral bl"></span>
+        <span class="corner-floral br"></span>
+
+        <p class="eyebrow">Save the Sacred Dates</p>
+        <h2 class="title">The Wedding Celebrations</h2>
+        <div class="divider"><span>✦</span></div>
+
+        <p class="lead">
+          Beneath lantern-lit sandstone arches and showers of jasmine, two families unite to celebrate a lifetime of love.
+        </p>
+
+        <div class="date-plate">
+          <span class="dp-day">Sunday · Shubh Vivah</span>
+          <span class="dp-big">14</span>
+          <span class="dp-month">February 2027</span>
+        </div>
+
+        <p class="body-text">
+          <strong>Sri Rajeshwar Sharma &amp; Smt. Nandini Sharma</strong> joyfully request your gracious presence at the
+          marriage of their son <strong>Aarav</strong> with <strong>Meera</strong>, beloved daughter of
+          <strong>Sri Devendra Kapoor &amp; Smt. Sunita Kapoor</strong>.
+        </p>
+
+        <!-- Interactive Itinerary Tabs -->
+        <div class="itinerary" aria-label="Wedding ceremonies schedule">
+          <div class="event-tabs" role="tablist">
+            <button class="event-tab active" type="button" role="tab" aria-selected="true" data-event="haldi">
+              <small>Feb 13 · Morning</small>
+              <span>Haldi &amp; Mehendi</span>
+            </button>
+            <button class="event-tab" type="button" role="tab" aria-selected="false" data-event="sangeet">
+              <small>Feb 13 · Evening</small>
+              <span>Sangeet Sandhya</span>
+            </button>
+            <button class="event-tab" type="button" role="tab" aria-selected="false" data-event="vivah">
+              <small>Feb 14 · Muhurat</small>
+              <span>Shubh Vivah</span>
+            </button>
+            <button class="event-tab" type="button" role="tab" aria-selected="false" data-event="reception">
+              <small>Feb 14 · Night</small>
+              <span>Royal Feast</span>
+            </button>
+          </div>
+
+          <div class="event-panel" id="eventPanel" role="tabpanel">
+            <div class="event-meta">
+              <span class="event-badge" id="evTime">10:30 AM · Courtyard Lawn</span>
+              <span class="event-badge event-dress" id="evDress">Attire: Marigold &amp; Ivory</span>
+            </div>
+            <h3 class="event-title" id="evTitle">Chandan, Haldi &amp; Henna Blooms</h3>
+            <p class="event-desc" id="evDesc">
+              A sun-drenched morning of fragrant sandalwood, turmeric blessings, folk melodies, and intricate bridal mehendi beneath floral canopies.
+            </p>
+          </div>
+        </div>
+
+        <blockquote class="dua">
+          <span class="shloka" lang="sa">गृभ्णामि ते सौभगत्वाय हस्तं मया पत्या जरदष्टिर्यथासः ।</span>
+          “I take your hand for eternal felicity, that we may walk together in grace through all seasons of life.”
+          <cite>Rigveda · Panigrahana Mantra</cite>
+        </blockquote>
+
+        <canvas class="butterfly-canvas"></canvas>
+      </div>
+    </section>
+
+    <!-- ================= OUR STORY & SAPTAPADI ================= -->
+    <section class="section" id="story">
+      <div class="card reveal story-card">
+        <span class="corner-floral tl"></span>
+        <span class="corner-floral tr"></span>
+        <span class="corner-floral bl"></span>
+        <span class="corner-floral br"></span>
+
+        <p class="eyebrow">Written in Destiny</p>
+        <h2 class="title">Our Journey &amp; Seven Vows</h2>
+        <div class="divider"><span>✦</span></div>
+
+        <p class="body-text">
+          From an unhurried winter evening conversation over cardamom chai in Udaipur to a quiet sunset promise beneath
+          carved palace arches, every step brought us closer to home.
+        </p>
+
+        <div class="trio story-trio">
+          <div>
+            <small class="milestone-year">2023 · Udaipur</small>
+            <b>First Spark</b>
+            <span>A chance meeting at a heritage literature evening turned hours into minutes.</span>
+          </div>
+          <div>
+            <small class="milestone-year">2025 · Jaipur</small>
+            <b>The Promise</b>
+            <span>Beneath lantern light and starlit skies, two families smiled and said yes.</span>
+          </div>
+          <div>
+            <small class="milestone-year">2027 · Forever</small>
+            <b>Sacred Union</b>
+            <span>Seven circles around the holy fire, sealing a lifetime of companionship.</span>
+          </div>
+        </div>
+
+        <!-- Interactive Saptapadi (Seven Sacred Vows) Explorer -->
+        <div class="vows-box">
+          <p class="vows-caption">Explore the Seven Sacred Vows (Saptapadi)</p>
+          <div class="vow-pills" role="tablist" aria-label="Seven Sacred Vows">
+            <button class="vow-pill active" type="button" data-vow="0">I</button>
+            <button class="vow-pill" type="button" data-vow="1">II</button>
+            <button class="vow-pill" type="button" data-vow="2">III</button>
+            <button class="vow-pill" type="button" data-vow="3">IV</button>
+            <button class="vow-pill" type="button" data-vow="4">V</button>
+            <button class="vow-pill" type="button" data-vow="5">VI</button>
+            <button class="vow-pill" type="button" data-vow="6">VII</button>
+          </div>
+          <div class="vow-readout">
+            <strong id="vowTitle">First Step · Nourishment &amp; Care</strong>
+            <p id="vowText">We promise to cherish and nurture each other, sharing abundance and simplicity in harmony.</p>
+          </div>
+        </div>
+
+        <canvas class="butterfly-canvas"></canvas>
+      </div>
+    </section>
+
+    <!-- ================= BLESSINGS ================= -->
+    <section class="section" id="blessings">
+      <div class="card reveal blessings-card">
+        <span class="corner-floral tl"></span>
+        <span class="corner-floral tr"></span>
+        <span class="corner-floral bl"></span>
+        <span class="corner-floral br"></span>
+
+        <p class="eyebrow">Gratitude &amp; Ashirwad</p>
+        <h2 class="title">With the Blessings of Our Elders</h2>
+        <div class="divider"><span>✦</span></div>
+
+        <p class="body-text">
+          Every cherished tradition we uphold rests upon the love, wisdom, and quiet sacrifices of our parents,
+          grandparents, and dear ones. As we step around the sacred fire, we carry your ashirwad like an eternal diya.
+        </p>
+
+        <div class="trio">
+          <div><b>Prem</b><span>a devotion that deepens gracefully with every passing year</span></div>
+          <div><b>Vishwas</b><span>a quiet faith that anchors us through every season</span></div>
+          <div><b>Samarpan</b><span>a kindness that always places the other’s joy first</span></div>
+        </div>
+
+        <p class="body-text">
+          May our home forever welcome laughter at its threshold, peace in its mornings, and gratitude in every prayer.
+        </p>
+
+        <blockquote class="dua">
+          <span class="shloka" lang="sa">समञ्जन्तु विश्वे देवाः समापो हृदयानि नौ ।<br>सं मातरिश्वा सं धाता समु देष्ट्री दधातु नौ ॥</span>
+          “May the universe and all sacred waters unite our two hearts as one.”
+          <cite>Rigveda 10.85.47</cite>
+        </blockquote>
+
+        <canvas class="butterfly-canvas"></canvas>
+      </div>
+    </section>
+
+    <!-- ================= GUEST BLESSINGS WALL ================= -->
+    <section class="section" id="guest-blessings">
+      <div class="card reveal blessings-wall-card">
+        <span class="corner-floral tl"></span>
+        <span class="corner-floral tr"></span>
+        <span class="corner-floral bl"></span>
+        <span class="corner-floral br"></span>
+
+        <p class="eyebrow">Share Your Ashirwad</p>
+        <h2 class="title">Guest Blessings</h2>
+        <div class="divider"><span>✦</span></div>
+
+        <p class="body-text">
+          Leave a heartfelt blessing note for <strong>Aarav &amp; Meera</strong> on our keepsake wall.
+        </p>
+
+        <form class="blessing-form" id="blessingForm">
+          <label class="field">
+            <span>Your Full Name</span>
+            <input type="text" id="guestName" required placeholder="e.g., Dr. Vikram &amp; Priya Sen" maxlength="60" />
+          </label>
+
+          <label class="field">
+            <span>Your Ashirwad or Message for the Couple</span>
+            <textarea id="guestWish" rows="3" required placeholder="Share a heartfelt blessing or memory..." maxlength="240"></textarea>
+          </label>
+
+          <button class="btn btn-gold" type="submit">Send Blessing</button>
+          <p class="blessing-status" id="blessingStatus" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="wishes-wall">
+          <p class="wishes-heading">Keepsake Ashirwad Wall</p>
+          <div class="wishes-grid" id="wishesGrid"></div>
+        </div>
+
+        <canvas class="butterfly-canvas"></canvas>
+      </div>
+    </section>
+
+    <!-- ================= VENUE ================= -->
+    <section class="section" id="venue">
+      <div class="card reveal venue-card">
+        <span class="corner-floral tl"></span>
+        <span class="corner-floral tr"></span>
+        <span class="corner-floral bl"></span>
+        <span class="corner-floral br"></span>
+
+        <p class="eyebrow">Join the Celebration</p>
+        <h2 class="title">Venue &amp; Hospitality</h2>
+        <div class="divider"><span>✦</span></div>
+
+        <p class="body-text">
+          We await the honour of welcoming you to the sandstone courtyards of Jaipur as <strong>Aarav</strong> &amp;
+          <strong>Meera</strong> begin their forever.
+        </p>
+
+        <div class="info-grid">
+          <div class="info">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2" /><path d="M3 9.5h18M8 2.5v4M16 2.5v4" /></svg>
+            <h3>Date</h3>
+            <p>13th – 14th Feb, 2027</p>
+          </div>
+          <div class="info">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+            <h3>Shubh Muhurat</h3>
+            <p>7:30 PM Pheras<br>Baraat at 5:30 PM</p>
+          </div>
+          <div class="info">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></svg>
+            <h3>Palace Venue</h3>
+            <p>Suryagarh Heritage Courtyard<br>Amer Road, Jaipur<br>Rajasthan</p>
+          </div>
+        </div>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Amer+Road+Jaipur+Rajasthan"
+          target="_blank" rel="noopener" class="palace-link" aria-label="Open venue location in Google Maps">
+          <img src="img/palace-venue.jpg" class="palace-img" alt="Heritage sandstone courtyard palace illuminated with lanterns and flowers">
+          <span class="map-pill">📍 Open in Google Maps</span>
+        </a>
+
+        <div class="hospitality-strip">
+          <div><strong>Airport Concierge</strong><span>Jaipur Int'l (JAI) · 35 mins</span></div>
+          <div><strong>Dress Etiquette</strong><span>Royal Indian / Heritage Silk</span></div>
+          <div><strong>Accommodations</strong><span>Courtyard Suites Reserved</span></div>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn-gold" target="_blank" rel="noopener"
+            href="https://www.google.com/maps/search/?api=1&query=Amer+Road+Jaipur+Rajasthan">Get Directions</a>
+          <a class="btn btn-outline" target="_blank" rel="noopener"
+            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Aarav+%26+Meera+Wedding&dates=20270214T120000Z/20270214T180000Z&details=You+are+warmly+invited+to+the+Shubh+Vivah+of+Aarav+Sharma+%26+Meera+Kapoor.&location=Suryagarh+Heritage+Courtyard,+Amer+Road,+Jaipur">Google Calendar</a>
+          <button class="btn btn-outline" id="downloadIcs" type="button">Save Invite (.ics)</button>
+        </div>
+
+        <canvas class="butterfly-canvas"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="divider"><span>✦</span></div>
+    <p class="footer-names">Aarav &amp; Meera</p>
+    <p class="footer-line">Your presence and heartfelt blessings are the greatest gift of all.</p>
+    <p class="footer-small">14 · 02 · 2027 · JAIPUR</p>
+    <div class="footer-cta">
+      <a class="btn btn-gold btn-make-yours"
+        href="https://wa.me/?text=I%20need%20a%20invitation%20website"
+        target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+        </svg>
+        Make Yours
+      </a>
+    </div>
+  </footer>
+
+  <div id="fx" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+
+</html>
